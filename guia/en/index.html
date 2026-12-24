@@ -100,7 +100,7 @@
   .base a{font-weight:600}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -145,7 +145,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In a nutshell</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>Talk at Home is a free kit of illustrated pages for parents, teachers, and caregivers to read with children ages 3 to 13. Each page shows a common situation (anger, a broken toy, a teasing classmate) and what the child can do, step by step, without lashing out and asking for help when needed. Your child does not need to know how to read. They can follow the pictures while you read the text. The map of 128 situations is available in two volumes, along with a 5-page pilot to download and print in cartoon or 3D style.</p>
 </div></section>
 
@@ -239,6 +239,51 @@
   <details><summary>Ch. 6 · My body belongs to me (released only after specialist review)</summary><ol start="105"><li>I can say “no” to a hug or a kiss</li><li>Body parts that are mine alone</li><li>A good secret × a bad secret</li><li>When someone asks me to do something strange</li><li>When someone makes me uncomfortable</li><li>Adults I trust</li><li>Getting lost in a crowded place</li><li>When a stranger starts talking to me</li></ol></details>
   <details><summary>Ch. 7 · On my phone and online</summary><ol start="113"><li>People say mean things about me in a group chat</li><li>Someone posts my photo without asking</li><li>A stranger messages me in a game</li><li>Someone asks for my photo or password</li><li>A dangerous video challenge</li><li>I see something scary on a screen</li><li>Screenshot, block, and tell an adult</li><li>Before I post: how would I feel if it were me?</li></ol></details>
   <details><summary>Ch. 8 · When I see it happen to someone else</summary><ol start="121"><li>I see someone being teased</li><li>Everyone laughs, but I don’t think it’s funny</li><li>Staying beside someone who is alone</li><li>Telling an adult without putting myself at risk</li><li>My friend is the one bullying someone</li><li>I bullied someone and want to make it right</li><li>A classmate who acts differently</li><li>Making school a better place</li></ol></details>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide, the map, and the pilot PDF are free, and reading with your child uses no AI. You only pay for printing, if you want to print. To create the text for a new page, you need access to Claude Code or Codex. Generating new illustrations depends on a project that is not included in the kit and is not public yet.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Optional: Claude Code or Codex reads the kit and writes the text of a page for your child's situation. This counts against your plan's usage limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>Opening or printing the PDF uses no AI. Assembling pages and the PDF from the ready-made images runs on your computer, with Python, ffmpeg, and Chromium.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>Agnes, only for new illustrations. It requires a key and the imagens-agnes project, which is not included in the kit and is not public. It may charge per use: check the pricing on the official website.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Download the pilot and read with your child</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">free (just the printing, if you want)</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Ask for the text of a new page (optional)</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's usage limit</td><td data-l="Where to change the model">the model of the open session</td></tr>
+<tr><td data-l="Step">Generate the illustrations for the new page (optional; depends on the imagens-agnes project, which is not included in the kit and is not public yet)</td><td data-l="Who does it">🔌 Agnes API</td><td data-l="What it uses">may charge per use</td><td data-l="Where to change the model">hard-coded</td></tr>
+<tr><td data-l="Step">Assemble the pages and the PDF (optional)</td><td data-l="Who does it">⚙️ program on your computer</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+</table></div>
+<p class="cu-n">The illustration generator needs Python, the <code>AGNES_API_KEY</code> key, and the imagens-agnes project, which is not included in this kit and is not public yet: with the kit alone, this step will not run. The image model is set in that project, and each new or redone illustration is one more request to the API.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you talk with your child about anger, unexpected setbacks, and teasing before they happen, with illustrated pages to read together. You get everything in the list below. It's free; reading and printing the pilot requires no installation, but building new pages requires Python and other programs on your computer.</p>
+<div class="duas">
+<div class="bloco">
+<h3>To read and talk</h3>
+<ul class="lista sim">
+<li><div><strong>Cartoon pilot</strong><span>shows 5 situations on A4 pages with 2D cartoon art, short text, and two questions to talk about as a family.</span></div></li>
+<li><div><strong>3D pilot</strong><span>presents the same 5 situations with illustrations in a 3D movie style, so you can pick the look your child prefers.</span></div></li>
+<li><div><strong>Map of 128 situations (in Portuguese)</strong><span>lists the topics in two volumes, with the age range, the 5 steps that repeat, and the template for each page.</span></div></li>
+<li><div><strong>Ready-made prompt for your AI</strong><span>asks Claude Code or Codex for the text of a new page about the situation your child is going through.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>To create new pages</h3>
+<ul class="lista sim">
+<li><div><strong>Texts of the 5 pages</strong><span>gathers the lines, the questions, and the description of each scene, and works as a template for writing another page.</span></div></li>
+<li><div><strong>Characters and illustrations</strong><span>holds the look of Leo, Bia, the mom, and the teacher, plus the scenes without text, in the cartoon and 3D versions.</span></div></li>
+<li><div><strong>Page builder</strong><span>combines texts and illustrations into A4 pages, as images and as a PDF. Requires Python, ffmpeg, and Chromium.</span></div></li>
+<li><div><strong>Illustration generator</strong><span>creates the missing scenes. Requires Python, an Agnes key, and the imagens-agnes project, which is not included in this kit and is not public yet.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">

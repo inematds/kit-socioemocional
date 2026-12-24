@@ -43,6 +43,32 @@ Reglas: nada de responder con agresión ni de burlarse, usa un lenguaje adecuado
 
 La investigación sobre historias sociales tiene resultados mixtos ([revisión de 2020](https://link.springer.com/article/10.1007/s40489-020-00235-6)). El kit no promete resultados: abre la conversación.
 
+## Cuánto cuesta
+
+La guía, el mapa y el piloto en PDF son gratis, y leer con el niño no gasta IA. Solo pagas la impresión, si quieres. Para crear el texto de una página nueva, necesitas tener acceso a Claude Code o a Codex. Generar dibujos nuevos depende de un proyecto que no viene en el kit y todavía no es público.
+
+- **🧠 IA:** Opcional: Claude Code o Codex lee el kit y escribe el texto de una página para la situación de tu hijo. Esto gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Abrir o imprimir el PDF no gasta IA. Armar páginas y PDF con las imágenes ya listas corre en tu computadora, con Python, ffmpeg y Chromium.
+- **🔌 Servicio externo:** Agnes, solo para dibujos nuevos. Pide una clave y el proyecto imagens-agnes, que no viene en el kit ni es público. Puede cobrar por uso: revisa el precio en el sitio oficial.
+
+## Qué incluye el kit
+
+Este kit te ayuda a conversar con el niño sobre el enojo, los imprevistos y las burlas antes de que ocurran, con páginas ilustradas para leer juntos. Para eso, recibes lo siguiente:
+
+**Para leer y conversar**
+
+- **[Piloto dibujado](piloto-desenho)**: muestra 5 situaciones en páginas A4 con dibujo 2D, texto corto y dos preguntas para conversar en familia.
+- **[Piloto en 3D](piloto)**: trae las mismas 5 situaciones con ilustraciones al estilo de película 3D, para que elijas el estilo visual que el niño prefiera.
+- **[Mapa de las 128 situaciones (en portugués)](MAPA.md)**: enumera los temas en dos volúmenes, con el rango de edad, los 5 pasos que se repiten y el modelo de cada página.
+- **[Pedido listo para tu IA](README.es.md)**: le pide a Claude Code o a Codex el texto de una página nueva sobre la situación que el niño está viviendo.
+
+**Para crear páginas nuevas**
+
+- **[Textos de las 5 páginas](piloto/roteiro.json)**: reúne los diálogos, las preguntas y la descripción de cada escena, y sirve de modelo para escribir otra página.
+- **[Personajes e ilustraciones](piloto-desenho/img)**: guarda la apariencia de Leo, Bia, la mamá y la maestra y las escenas sin texto, en las versiones dibujadas y en 3D.
+- **[Armador de páginas](motor/montar_paginas.py)**: une textos e ilustraciones en páginas A4, en imagen y en PDF. Requiere Python, ffmpeg y Chromium.
+- **[Generador de ilustraciones](motor/gerar_imagens.py)**: crea las escenas que faltan. Requiere Python, la clave de Agnes y el proyecto imagens-agnes, que no viene en el kit ni está público.
+
 ---
 
 ## Instalación técnica

@@ -43,6 +43,32 @@ Rules: no retaliation or mockery, language suited to their age, and show me only
 
 Research on Social Stories has mixed results ([2020 review](https://link.springer.com/article/10.1007/s40489-020-00235-6)). The kit does not promise results: it opens the conversation.
 
+## How much it costs
+
+The guide, the map, and the pilot PDF are free, and reading with your child uses no AI. You only pay for printing, if you want to print. To create the text for a new page, you need access to Claude Code or Codex. Generating new illustrations depends on a project that is not included in the kit and is not public yet.
+
+- **🧠 AI:** Optional: Claude Code or Codex reads the kit and writes the text of a page for your child's situation. This counts against your plan's usage limit.
+- **⚙️ Software, no AI:** Opening or printing the PDF uses no AI. Assembling pages and the PDF from the ready-made images runs on your computer, with Python, ffmpeg, and Chromium.
+- **🔌 External service:** Agnes, only for new illustrations. It requires a key and the imagens-agnes project, which is not included in the kit and is not public. It may charge per use: check the pricing on the official website.
+
+## What’s in the kit
+
+This kit helps you talk with your child about anger, unexpected setbacks, and teasing before they happen, with illustrated pages to read together. Here’s what you get:
+
+**To read and talk**
+
+- **[Cartoon pilot](piloto-desenho)**: shows 5 situations on A4 pages with 2D cartoon art, short text, and two questions to talk about as a family.
+- **[3D pilot](piloto)**: presents the same 5 situations with illustrations in a 3D movie style, so you can pick the look your child prefers.
+- **[Map of 128 situations (in Portuguese)](MAPA.md)**: lists the topics in two volumes, with the age range, the 5 steps that repeat, and the template for each page.
+- **[Ready-made prompt for your AI](README.en.md)**: asks Claude Code or Codex for the text of a new page about the situation your child is going through.
+
+**To create new pages**
+
+- **[Texts of the 5 pages](piloto/roteiro.json)**: gathers the lines, the questions, and the description of each scene, and works as a template for writing another page.
+- **[Characters and illustrations](piloto-desenho/img)**: holds the look of Leo, Bia, the mom, and the teacher, plus the scenes without text, in the cartoon and 3D versions.
+- **[Page builder](motor/montar_paginas.py)**: combines texts and illustrations into A4 pages, as images and as a PDF. Requires Python, ffmpeg, and Chromium.
+- **[Illustration generator](motor/gerar_imagens.py)**: creates the missing scenes. Requires Python, an Agnes key, and the imagens-agnes project, which is not included in this kit and is not public yet.
+
 ---
 
 ## Technical setup

@@ -100,7 +100,7 @@
   .base a{font-weight:600}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -145,7 +145,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em uma frase</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>O Conversa em Casa é um kit grátis de páginas ilustradas para pais, professores e cuidadores lerem com crianças de 3 a 13 anos. Cada página mostra uma situação comum (raiva, um brinquedo que quebra, um colega que provoca) e o que a criança pode fazer, passo a passo, sem revidar e pedindo ajuda quando precisa. Não precisa saber ler: a criança acompanha pelos desenhos e você lê o texto. Hoje estão no ar o mapa com 128 situações em dois volumes e um piloto de 5 páginas para baixar e imprimir, em desenho ou em 3D.</p>
 </div></section>
 
@@ -239,6 +239,51 @@
   <details><summary>Cap. 6 · Meu corpo é meu (sai só depois de revisão de especialista)</summary><ol start="105"><li>Posso dizer "não" a um abraço ou beijo</li><li>Partes do corpo que são só minhas</li><li>Segredo bom × segredo ruim</li><li>Quando pedem algo estranho</li><li>Quando alguém me deixa desconfortável</li><li>Meus adultos de confiança</li><li>Me perder num lugar cheio</li><li>Quando um estranho puxa conversa</li></ol></details>
   <details><summary>Cap. 7 · No celular e na internet</summary><ol start="113"><li>Falam mal de mim no grupo</li><li>Postam minha foto sem eu querer</li><li>Um desconhecido me chama no jogo</li><li>Me pedem foto ou senha</li><li>Um desafio perigoso no vídeo</li><li>Vejo algo que me assusta na tela</li><li>Print, bloqueio e adulto</li><li>Antes de postar: e se fosse comigo?</li></ol></details>
   <details><summary>Cap. 8 · Quando eu vejo acontecer com outro</summary><ol start="121"><li>Vejo alguém sendo zoado</li><li>Todos riem e eu não acho graça</li><li>Ficar do lado de quem está sozinho</li><li>Avisar um adulto sem me expor</li><li>Meu amigo é quem faz bullying</li><li>Eu fiz bullying e quero consertar</li><li>Um colega com jeito diferente</li><li>Fazer a escola um lugar melhor</li></ol></details>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia, o mapa e o piloto em PDF são grátis, e ler com a criança não gasta IA. Só paga a impressão, se quiser. Para criar o texto de uma página nova, você precisa ter acesso ao Claude Code ou ao Codex. Gerar desenhos novos depende de um projeto que não vem no kit e ainda não está público.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Opcional: o Claude Code ou o Codex lê o kit e escreve o texto de uma página para a situação do seu filho. Isso gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Abrir ou imprimir o PDF não gasta IA. Montar páginas e PDF com as imagens prontas roda no seu computador, com Python, ffmpeg e Chromium.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>Agnes, só para desenhos novos. Pede chave e o projeto imagens-agnes, que não vem no kit nem está público. Pode cobrar por uso: confira o preço no site oficial.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Baixar o piloto e ler com a criança</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">grátis (só a impressão, se quiser)</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Pedir o texto de uma página nova (opcional)</td><td data-l="Quem faz">🧠 Claude Code ou Codex</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Gerar as ilustrações da página nova (opcional; depende do projeto imagens-agnes, que não vem no kit e ainda não está público)</td><td data-l="Quem faz">🔌 API da Agnes</td><td data-l="O que gasta">pode cobrar por uso</td><td data-l="Onde se troca o modelo">fixo no código</td></tr>
+<tr><td data-l="Etapa">Montar as páginas e o PDF (opcional)</td><td data-l="Quem faz">⚙️ programa no seu computador</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">O gerador de ilustrações precisa de Python, da chave <code>AGNES_API_KEY</code> e do projeto imagens-agnes, que não vem neste kit e ainda não está público: só com o kit, essa etapa não roda. O modelo de imagem é definido nesse projeto, e cada desenho novo ou refeito é mais um pedido à API.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você conversar com a criança sobre raiva, imprevistos e provocações antes que aconteçam, com páginas ilustradas para ler junto. Para isso, você recebe tudo o que está na lista abaixo. É grátis; ler e imprimir o piloto não pede instalação, mas montar páginas novas pede Python e outros programas no computador.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Para ler e conversar</h3>
+<ul class="lista sim">
+<li><div><strong>Piloto em desenho</strong><span>mostra 5 situações em páginas A4 com desenho 2D, texto curto e duas perguntas para conversar em família.</span></div></li>
+<li><div><strong>Piloto em 3D</strong><span>traz as mesmas 5 situações com ilustrações em estilo de filme 3D, para você escolher o visual que a criança prefere.</span></div></li>
+<li><div><strong>Mapa das 128 situações</strong><span>lista os temas em dois volumes, com faixa de idade, os 5 passos que se repetem e o modelo de cada página.</span></div></li>
+<li><div><strong>Pedido pronto para a sua IA</strong><span>pede ao Claude Code ou ao Codex o texto de uma página nova sobre a situação que a criança está vivendo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Para criar novas páginas</h3>
+<ul class="lista sim">
+<li><div><strong>Textos das 5 páginas</strong><span>reúne as falas, as perguntas e a descrição de cada cena, e serve de modelo para escrever outra página.</span></div></li>
+<li><div><strong>Personagens e ilustrações</strong><span>guarda o visual de Leo, Bia, mãe e professora e as cenas sem texto, nas versões em desenho e em 3D.</span></div></li>
+<li><div><strong>Montador de páginas</strong><span>junta textos e ilustrações em páginas A4, em imagem e em PDF. Precisa de Python, ffmpeg e Chromium.</span></div></li>
+<li><div><strong>Gerador de ilustrações</strong><span>cria as cenas que faltam. Exige Python, chave da Agnes e o projeto imagens-agnes, que não vem no kit nem está público.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">
